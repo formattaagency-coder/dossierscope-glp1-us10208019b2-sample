@@ -26,7 +26,7 @@ This repository publishes a **10-compound verified excerpt** (`US10208019B2_samp
 ### Key Columns Included in the Sample (`22` of `62` full columns)
 
 - **Identifiers & Structure:** `compound_id`, `chembl_id`, `series`, `canonical_smiles`, `inchikey`, `calculated_inchikey`
-- **Normalized Bioactivity:** `activity_type` (`EC50`), `activity_value` (`nM`), `activity_units`, `pchembl_value`
+- **Canonical Normalized Bioactivity:** `activity_type` (`EC50`), `activity_value` (`nM`), `activity_units`, `pchembl_value` — all 244/244 verified values trace homogeneously to ChEMBL Assay 1 (CHO GLP-1R Clone H6, `CHEMBL5732842`, high density `Bmax = 1,900 fmol/mg`); the full commercial CSV also retains secondary low-density Clone C6 (`CHEMBL5732843`) values in `EC50_Glucagon-like_peptide_1_receptor`, documented in the shipped `COLUMN_DICTIONARY.md`.
 - **Physicochemical Descriptors (RDKit):** `MW`, `cLogP`, `TPSA`, `QED`, `SA_Score`, `CNS_MPO`
 - **Medicinal Chemistry & Structural Alerts:** `PAINS_Status`, `Brenk_Status`, `NIH_Status`, `Ro5_Violations`, `Ro3_Pass`, `Veber_Pass`
 
