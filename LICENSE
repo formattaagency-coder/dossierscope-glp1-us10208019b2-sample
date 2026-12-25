@@ -1,0 +1,12 @@
+Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+
+The curated bioactivity sample dataset (US10208019B2_sample_10_compounds.csv) in this
+repository incorporates bioactivity records from ChEMBL (EMBL-EBI, document CHEMBL5726519),
+licensed under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
+
+Full license text: https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+Additional source attributions:
+- Patent US10208019B2 (Pfizer) via Google Patents (public document).
+- Molecular descriptors and PAINS/Brenk/NIH structural alerts computed with RDKit (BSD-3-Clause).
+- openFDA regulatory references via https://open.fda.gov (U.S. Public Domain CC0; FDA does not endorse DossierScope).
