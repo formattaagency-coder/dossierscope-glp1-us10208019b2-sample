@@ -18,7 +18,7 @@ This repository publishes a **10-compound verified excerpt** (`US10208019B2_samp
 | RDKit recalculated InChIKey parity (`inchikey == calculated_inchikey`) | **244 / 244 (100%)** |
 | Structural alert screening (RDKit FilterCatalog) | **244/244** PAINS-clean · **244/244** NIH-clean · **242/244** Brenk-clean |
 | Sub-nanomolar agonists (`pChEMBL >= 9.0`) | **27 compounds** |
-| Reference anchor — Danuglipron (`CHEMBL4518483`) | **EC50 = 0.95 nM** (`pChEMBL = 9.02`, InChIKey `HYBAKUMPISVZQP-DEOSSOPVSA-N`) |
+| Reference SAR anchor — Danuglipron (`CHEMBL4518483`) | **EC50 = 0.95 nM** in Clone H6 (`pChEMBL = 9.02`, InChIKey `HYBAKUMPISVZQP-DEOSSOPVSA-N`; Pfizer discontinued clinical development Apr 14, 2025 — retained as an oral GLP-1R SAR benchmark) |
 | Chemical series clustering | `Piperidine_Benzimidazole` (158), `Piperazine_Analogs` (44), `Oxetane_N1` (26), `Piperidine_Imidazopyridine` (16) |
 | Full commercial formats | 62-column CSV + 60-field parity-verified 2D SDF (joined alert & rule-of-5 tags) + offline 244-card 2D HTML explorer |
 | Sample CSV SHA-256 (`US10208019B2_sample_10_compounds.csv`) | `2bd0765310106f72eb3fea52b709dbe488b393f7c3c49800d85c8cf1f8923e05` |
@@ -26,7 +26,7 @@ This repository publishes a **10-compound verified excerpt** (`US10208019B2_samp
 ### Key Columns Included in the Sample (`22` of `62` full columns)
 
 - **Identifiers & Structure:** `compound_id`, `chembl_id`, `series`, `canonical_smiles`, `inchikey`, `calculated_inchikey`
-- **Normalized Bioactivity:** `activity_type` (`EC50`), `activity_value` (`nM`), `activity_units`, `pchembl_value`
+- **Canonical Normalized Bioactivity:** `activity_type` (`EC50`), `activity_value` (`nM`), `activity_units`, `pchembl_value` — all 244/244 verified values trace homogeneously to ChEMBL Assay 1 (CHO GLP-1R Clone H6, `CHEMBL5732842`, high density `Bmax = 1,900 fmol/mg`); the full commercial CSV also retains secondary low-density Clone C6 (`CHEMBL5732843`) values in `EC50_Glucagon-like_peptide_1_receptor`, documented in the shipped `COLUMN_DICTIONARY.md`.
 - **Physicochemical Descriptors (RDKit):** `MW`, `cLogP`, `TPSA`, `QED`, `SA_Score`, `CNS_MPO`
 - **Medicinal Chemistry & Structural Alerts:** `PAINS_Status`, `Brenk_Status`, `NIH_Status`, `Ro5_Violations`, `Ro3_Pass`, `Veber_Pass`
 
