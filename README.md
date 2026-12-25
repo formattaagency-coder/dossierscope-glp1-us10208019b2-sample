@@ -18,7 +18,7 @@ This repository publishes a **10-compound verified excerpt** (`US10208019B2_samp
 | RDKit recalculated InChIKey parity (`inchikey == calculated_inchikey`) | **244 / 244 (100%)** |
 | Structural alert screening (RDKit FilterCatalog) | **244/244** PAINS-clean · **244/244** NIH-clean · **242/244** Brenk-clean |
 | Sub-nanomolar agonists (`pChEMBL >= 9.0`) | **27 compounds** |
-| Reference anchor — Danuglipron (`CHEMBL4518483`) | **EC50 = 0.95 nM** (`pChEMBL = 9.02`, InChIKey `HYBAKUMPISVZQP-DEOSSOPVSA-N`) |
+| Reference SAR anchor — Danuglipron (`CHEMBL4518483`) | **EC50 = 0.95 nM** in Clone H6 (`pChEMBL = 9.02`, InChIKey `HYBAKUMPISVZQP-DEOSSOPVSA-N`; Pfizer discontinued clinical development Apr 14, 2025 — retained as an oral GLP-1R SAR benchmark) |
 | Chemical series clustering | `Piperidine_Benzimidazole` (158), `Piperazine_Analogs` (44), `Oxetane_N1` (26), `Piperidine_Imidazopyridine` (16) |
 | Full commercial formats | 62-column CSV + 60-field parity-verified 2D SDF (joined alert & rule-of-5 tags) + offline 244-card 2D HTML explorer |
 | Sample CSV SHA-256 (`US10208019B2_sample_10_compounds.csv`) | `2bd0765310106f72eb3fea52b709dbe488b393f7c3c49800d85c8cf1f8923e05` |
